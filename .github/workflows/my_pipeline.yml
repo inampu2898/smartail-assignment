@@ -1,0 +1,19 @@
+name: ci/cd checkout to repository
+
+on:
+  workflow_dispatch:
+
+jobs:
+  checkout-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: github clone repo
+        uses: GuillaumeFalourd/clone-github-repo-action@v2.1
+        with:
+          depth: 1
+          branch: 'main'
+          owner: 'inampu2898'
+          repository: 'smartail-assignment'
+
+      
